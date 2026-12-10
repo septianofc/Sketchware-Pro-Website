@@ -1,4 +1,4 @@
----
+2---
 title: Introduction
 description: Introducing Sketchware Pro! Create Android apps on your smartphone, without writing even a single line of code.
 sidebar_position: 1
@@ -72,4 +72,4 @@ You can also contribute by reporting issues, suggesting new features, and helpin
 
 ## Full docs
 Click the next button to see more docs, and if you can't find any, there's a search feature present in the website. If you're unable to find any documentation even with search, try finding it on this clone of [official Sketchware docs website](https://sketchware-docs.vercel.app/docs/getting-started.html/).
-If you still don't find what you need, please request it to us in our Discord server. The link is mentioned in the website's footer.
+If you still don't find what you need, please request it to us in our Discord server. The link is mentioned in the website's footer asia.
